@@ -1,3 +1,0 @@
-module.exports=[42207,a=>{"use strict";let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/src/app/(auth)/(main-auth)/layout.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/app/(auth)/(main-auth)/layout.tsx","default");a.s(["default",0,b])},38109,a=>{"use strict";var b=a.i(42207);a.n(b)},75443,function(a){a.n(a.i(38109))}];
-
-//# sourceMappingURL=src_app_%28auth%29_%28main-auth%29_layout_tsx_09hdeyhhrricf._.js.map
